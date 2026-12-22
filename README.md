@@ -1,19 +1,40 @@
-# SigmaOS-timer
+# SigmaOS-timer2
 
-SigmaOS component: **timer**.
+> Timer scheduler v2 for SigmaOS
 
-## Overview
-Timer/cron-like scheduler for SigmaOS.
+Second-generation timer/cron-like scheduler — a rewrite of
+`SigmaOS-timer` with the same `sigmaos-timer` CLI surface.
 
-## Commands
+## Details
 
-`sigmaos-timer` — Timer scheduler.
+- **Kind:** binary (`sigmaos-timer`)
+- **Language:** Rust
+- **Maturity:** Implemented — `cargo test`; `test.sh` lifecycle checks
+- **License:** GPL-3.0-or-later
 
-- add/list/remove/run/path
-- State persists under `$XDG_STATE_HOME/sigmaos/`.
+## Build & Test
+
+```sh
+cargo build --release
+cargo test
+test.sh
+```
+
+## Usage
+
+```sh
+sigmaos-timer <add|list|remove|run> [name|schedule] [command]
+sigmaos-timer path
+```
+
+State persists under `$XDG_STATE_HOME/sigmaos/`.
+
+> This repo shares the `sigmaos-timer` binary name with `SigmaOS-timer` —
+> they cannot both be installed. `SigmaOS-timer` is v1; this is v2. The
+> fleet registry (`COMPONENTS.toml` in SigmaOS-meta) tracks which is
+> canonical — confirm there before installing or extending.
 
 ## See Also
 
-- [SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS) — fleet connector & registry
-- [SigmaOS-meta](https://github.com/AaryanSinghChauhan09/SigmaOS-meta) — fleet status & agent guide
-- [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) — bootable images + installers
+- [SigmaOS-timer](https://github.com/AaryanSinghChauhan09/SigmaOS-timer) — v1
+- [SigmaOS-cron](https://github.com/AaryanSinghChauhan09/SigmaOS-cron)
