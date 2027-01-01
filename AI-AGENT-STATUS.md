@@ -7,12 +7,12 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-timer2
-- **Description:** Integration for GNOME Timer: package management, config deployment, and CLI helpers.
+- **Description:** SigmaOS integration for GNOME Timer: package management, config deployment, and CLI helpers.
 - **Implementation:** Rust — 2 source file(s), ~177 LOC + 2 shell script(s), ~100 LOC
 - **Language:** shell · **Maturity:** Implemented
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** chore(manifest): align component.name with repository name (2026-12-23)
-- **Working tree:** 4 uncommitted change(s)
+- **Last commit:** docs(wiki): add _Sidebar.md navigation generated from wiki pages (2027-01-01)
+- **Working tree:** clean
 
 ## Connection status
 
