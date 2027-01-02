@@ -1,6 +1,7 @@
 ## SigmaOS-timer2
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-timer2 — Development Plan
 - [timer2_Wiki](timer2_Wiki.md) — SigmaOS-timer Component Wiki
 
 ## Fleet
